@@ -23,7 +23,7 @@ Each notification carries the session title, the turn number, a short summary, a
 
 ## Configuration
 
-Open **Plugins → Notify Hub → configuration** in DSH. The form edits: enabled events, quiet hours, minimum turn duration, per-channel switches, webhook URLs and secrets, mention options, and desktop sound/focus behavior. **Save** writes the config, **Test** sends a synthetic notification without touching your filters.
+Open **Settings (Ctrl+,) → Notify Hub** in DSH (or the same form under **Plugins → Notify Hub**). The form edits: enabled events, quiet hours, minimum turn duration, per-channel switches, webhook URLs and secrets, mention options, and desktop sound/focus behavior. **Save** writes the config, **Test** sends a synthetic notification without touching your filters.
 
 Config lives in `~/.dsh/notify-hub/config.json` (mode `0600`). Webhooks are stored there in plain text; treat that file as a credential.
 

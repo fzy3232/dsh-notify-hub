@@ -8,7 +8,7 @@ Multi-channel notifications for DeepSeek Harness (DSH): Feishu, WeCom, DingTalk,
 - **State-specific feedback** — `done` (green ✅), `failed` (red ❌), `needs-action` (amber 🔔 for approvals and questions), and `info`, each with its own color and sound where the channel supports it.
 - **Event normalization** — completed / failed turns, tool approval requests, and assistant questions are traced per session and turn.
 - **Policy** — event allow-list, quiet hours (needs-action and failed can bypass), minimum turn duration, and rate limiting.
-- **Configuration UI** — a settings section on the Notify Hub row in **Plugins**, with live save and one-click tests.
+- **Configuration UI** — a **Settings (Ctrl+,) → Notify Hub** section with live save and one-click tests; the plugin detail page keeps the same form.
 - **No extra dependencies** — Node 24+ built-ins only (`fetch`, `crypto`, `node:http`).
 - **Real-world verified** — WeCom and DingTalk group bots tested against live webhooks (DingTalk HMAC signing included); browser toasts confirmed in a running DSH window.
 
@@ -19,7 +19,7 @@ From a DSH session with `plugin_manager`:
 1. Install this directory: `plugin_manager` → `install_bundle` with the absolute path of this package.
 2. Or open **Plugins → Add plugin**, pick this folder, then enable the **Notify Hub** row.
 
-Enable the channels you want in **Plugins → Notify Hub → configuration**.
+Open **Settings (Ctrl+,) → Notify Hub** (in the left sidebar, below Archived chats), enable the channels you want, and save. The same form is also reachable from the **Plugins → Notify Hub** detail page.
 
 ## Configuration
 

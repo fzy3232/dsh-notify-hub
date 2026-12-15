@@ -39,6 +39,8 @@ window.__ModuleLoader__.load({
     }
 
     const DICT = {
+      title: '通知中心',
+      subtitle: '配置推送渠道、触发事件与免打扰规则；保存后即时生效。',
       general: '通用',
       enableHub: '启用通知中心',
       events: '通知事件',
@@ -668,6 +670,12 @@ window.__ModuleLoader__.load({
       return h(
         'div',
         { style: { fontSize: 13, maxWidth: 720 } },
+        h(
+          'div',
+          { style: { marginBottom: 12 } },
+          h('div', { style: { fontSize: 18, fontWeight: 600 } }, t('title')),
+          h('div', { style: { fontSize: 12, opacity: 0.7, marginTop: 2 } }, t('subtitle')),
+        ),
         statusLine,
         generalCard,
         eventsCard,
@@ -705,6 +713,12 @@ window.__ModuleLoader__.load({
         )
         ctx.slots.inject('plugins.bundle.config', () =>
           ctx.slots.register({ name: 'plugins.bundle.config', key: BUNDLE, locale: NS, inject: () => ({}) }, Settings),
+        )
+        ctx.slots.inject('settings.section', () =>
+          ctx.slots.register(
+            { name: 'settings.section', id: 'notify-hub', order: 80, label: () => t0('title'), locale: NS, inject: () => ({}) },
+            Settings,
+          ),
         )
       },
     }
