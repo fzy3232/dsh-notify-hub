@@ -1,0 +1,54 @@
+{
+  "name": "dsh-notify-hub",
+  "version": "0.1.0",
+  "description": "Multi-channel notifications for DeepSeek Harness (DSH): Feishu, WeCom and DingTalk group-bot webhooks, native desktop toasts (macOS/Windows/Linux) and in-app browser toasts, with distinct feedback for done, failed and needs-action states.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fzy3232/dsh-notify-hub.git"
+  },
+  "homepage": "https://github.com/fzy3232/dsh-notify-hub#readme",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "notifications",
+    "feishu",
+    "wecom",
+    "dingtalk"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "docs",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}

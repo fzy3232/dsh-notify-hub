@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Notify Hub",
+    "description": "Multi-channel notifications for DeepSeek Harness: Feishu, WeCom, DingTalk, desktop (macOS/Windows) and browser, with state-specific feedback.",
+    "detail": "docs/DETAIL.md"
+  }
+}

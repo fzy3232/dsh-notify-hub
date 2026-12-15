@@ -1,0 +1,3 @@
+- insert:
+    - id: notify-hub
+      name: dsh-notify-hub
